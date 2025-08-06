@@ -1,6 +1,6 @@
-/home/keerthivasanv/Desktop/Springboot/app/src/main/java/com/todo/list/app/AppApplication.java
-/home/keerthivasanv/Desktop/Springboot/app/src/main/java/com/todo/list/app/Config/WebConfig.java
-/home/keerthivasanv/Desktop/Springboot/app/src/main/java/com/todo/list/app/Controller/ToDoController.java
-/home/keerthivasanv/Desktop/Springboot/app/src/main/java/com/todo/list/app/Model/ToDo.java
-/home/keerthivasanv/Desktop/Springboot/app/src/main/java/com/todo/list/app/Repo/ToDoRepo.java
-/home/keerthivasanv/Desktop/Springboot/app/src/main/java/com/todo/list/app/Service/ToDoService.java
+/home/keerthivasanv/Desktop/Springboot/ToDo/Todo_backend/src/main/java/com/todo/list/app/AppApplication.java
+/home/keerthivasanv/Desktop/Springboot/ToDo/Todo_backend/src/main/java/com/todo/list/app/Config/WebConfig.java
+/home/keerthivasanv/Desktop/Springboot/ToDo/Todo_backend/src/main/java/com/todo/list/app/Controller/ToDoController.java
+/home/keerthivasanv/Desktop/Springboot/ToDo/Todo_backend/src/main/java/com/todo/list/app/Model/ToDo.java
+/home/keerthivasanv/Desktop/Springboot/ToDo/Todo_backend/src/main/java/com/todo/list/app/Repo/ToDoRepo.java
+/home/keerthivasanv/Desktop/Springboot/ToDo/Todo_backend/src/main/java/com/todo/list/app/Service/ToDoService.java
